@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio Editor Pro AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h1>AI Audio Separator</h1>
+
+<input type="file" id="fileInput" accept="audio/*" />
+<button id="uploadBtn" onclick="upload()">Upload & Process</button>
+
+<div id="progressContainer" style="display:none; width:300px; margin-top:10px;">
+    <div id="progressBar" style="
+        width:0%;
+        height:20px;
+        background:#4caf50;
+        text-align:center;
+        color:white;
+        font-size:12px;">
+        0%
+    </div>
+</div>
+
+<p id="status"></p>
+
+<div id="downloads"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
